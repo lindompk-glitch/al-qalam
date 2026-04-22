@@ -1,0 +1,24 @@
+{
+  "overview": "Al Qalam is a Quran reading web app with all 114 surahs, verse-by-verse Arabic text display, a Qibla compass using geolocation to point toward Mecca, and a clean navigation menu with dark mode support.",
+  "features": [
+    "Browse all 114 Surahs with Arabic names",
+    "Ayah detail view with Uthmanic Arabic font",
+    "Font size adjustment for comfortable reading",
+    "Bookmark your reading position",
+    "Qibla compass using device geolocation",
+    "Bearing and distance to Mecca display",
+    "Dark/light mode toggle",
+    "Mobile-responsive bottom navigation"
+  ],
+  "category": "productivity",
+  "tags": [
+    "quran",
+    "islam",
+    "arabic",
+    "qibla",
+    "compass",
+    "religious",
+    "reading"
+  ],
+  "last_updated": "2026-04-22T22:49:19.030Z"
+}

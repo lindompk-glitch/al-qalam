@@ -1,0 +1,38 @@
+type SurahNumber = nat;
+type Surah = 
+ record {
+   arabicName: text;
+   ayahCount: nat;
+   englishName: text;
+   number: nat;
+   revelationType: RevelationType;
+ };
+type RevelationType = 
+ variant {
+   Meccan;
+   Medinan;
+ };
+type Preferences = 
+ record {
+   darkMode: bool;
+   fontSize: nat;
+ };
+type Bookmark = 
+ record {
+   ayah: AyahNumber;
+   surah: SurahNumber;
+ };
+type AyahNumber = nat;
+type Ayah = 
+ record {
+   arabicText: text;
+   number: nat;
+ };
+service : {
+  getAyahs: (surahNumber: SurahNumber) -> (vec Ayah) query;
+  getBookmark: () -> (opt Bookmark) query;
+  getPreferences: () -> (Preferences) query;
+  listSurahs: () -> (vec Surah) query;
+  setBookmark: (bookmark: Bookmark) -> ();
+  setPreferences: (preferences: Preferences) -> ();
+}
